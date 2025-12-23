@@ -1,0 +1,2 @@
+# bazaarbot
+yog shard checker
